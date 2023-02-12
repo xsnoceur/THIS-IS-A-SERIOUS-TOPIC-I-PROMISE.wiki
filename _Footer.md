@@ -1,0 +1,11 @@
+WHY ARE YOU STILL WAITING FOR THAT PERSON,THEY DON’T WANT YOU. 
+
+Source: My cat who died 10000 years ago. 
+
+Cause of Death: Good thing. He ressurected after seeing you look so desperate. 
+
+BAD NEWS FOR YOU: THEY DON’T CARE ABOUT YOU. 
+
+MY MOTIVATION FOR YOU: DON’T GIVE UP! THERE ARE STILL MANY THINGS FOR YOU TO SUFFER!!! <333 
+
+SPREAD HATE, NOT LOVE. DUH. 
